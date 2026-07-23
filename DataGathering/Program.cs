@@ -17,6 +17,8 @@ namespace DataGathering
             string phoneNumbet = Console.ReadLine();
             Console.WriteLine("What Is Your AccountNo ?");
             string accountNo = Console.ReadLine();
+            Console.WriteLine("How Old Are You");
+            string age = Console.ReadLine();
         }
     }
 }
